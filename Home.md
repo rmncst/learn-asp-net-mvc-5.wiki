@@ -14,7 +14,7 @@ Outras fontes de informações preciosas são descritas a seguir:
 * Grande Profissional com grandes cursos sobre .NET: https://www.eduardopires.net.br/
 
 ## Roteiro do Curso
-* Introdução ao Asp.Met MVC
+* Introdução ao Asp.Net MVC
 * Introdução ao .NET
 * Desenvolvendo Aplicações Web
 
